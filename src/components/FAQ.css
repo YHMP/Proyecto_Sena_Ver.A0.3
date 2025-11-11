@@ -1,0 +1,193 @@
+/* Estilo general para toda la página */
+.pagina-principal {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+
+  /* Imagen de fondo personalizada */
+  background-image: url('../assets/Fondo_PaginaPrincipal.png');
+  background-size: cover;         /* Cubre toda el área disponible */
+  background-position: center;    /* Centra la imagen */
+  background-repeat: no-repeat;   /* No se repite la imagen */
+
+  color: #fff; /* Color del texto para que contraste con la imagen */
+}
+
+/* Encabezado superior con botones alineados a la derecha */
+.encabezado {
+  background-color: rgba(241, 159, 50, 0.8); /* Fondo semitransparente verde */
+  padding: 1rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Contenedor que agrupa los tres botones */
+.botones-superiores {
+  display: flex;
+  gap: 1rem; /* Espaciado entre los botones */
+}
+
+/* Estilo individual para los botones decorativos */
+.boton-menu {
+  background-color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  color: #995c0d;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+
+
+/* ESTILOS PARA EL BUSCADOR: */
+.contenedor-buscador {
+  border: none;
+  border-radius: 20px;
+  width: 400px;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  color: #995c0d;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.buscador {
+	width: 100%;
+	padding: 4px 10px;
+	border: none;
+	border-radius: 2px;
+	outline: none;
+}
+.buscador::placeholder {
+	color: #191919;
+}
+.buscador::-webkit-search-cancel-button {
+	display: none;
+}
+.boton-menu:hover {
+  background-color: #d8f3e6;
+}
+
+
+
+
+/* Sección principal que muestra el texto de bienvenida */
+.contenido-principal {
+  text-align: center;
+  margin-top: 5rem;
+
+  /* Fondo translúcido para mejorar legibilidad del texto sobre la imagen */
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 2rem;
+  border-radius: 10px;
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Título principal */
+.contenido-principal h1 {
+  font-size: 2.5rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Título principal */
+.contenido-principal h4 {
+  color: rgba(255, 169, 11, 0.9);
+}
+
+/* Subtítulo */
+.contenido-principal p {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+
+/* Sección principal que muestra el texto que actúa como contenido de la página */
+.descripcion-principal {
+  text-align: center;
+  margin-top: 3rem;
+
+  /* Fondo translúcido para mejorar legibilidad del texto sobre la imagen */
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 2rem;
+  border-radius: 8px;
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Sección individual para los elementos con tamaño H3 */
+.descripcion-principal h3 {
+  text-align: center;
+  margin-top: 3rem;
+  color: rgba(255, 169, 11, 0.9);
+}
+
+
+/* Barra superior horizontal */
+.barra-superior {
+  display: flex;
+  justify-content: flex-end; /* Alinea todo a la derecha */
+  align-items: center;
+  padding: 1rem;
+  background-color: rgba(0, 0, 0, 0.7);
+  position: relative;
+}
+
+/* Botones comunes */
+.btn-superior {
+  margin-right: 1rem;
+  background-color: #ffffff10;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+/* Botón circular con imagen de perfil */
+.btn-perfil {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #fff;
+  background-color: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+.btn-perfil img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ajusta bien la imagen al círculo */
+}
+
+.boton-toggle-menu {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1100;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 24px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.boton-toggle-menu:hover {
+  background-color: #2980b9;
+}
+
+.contenido {
+  margin-left: 80px;
+  padding: 40px;
+  color: white;
+}
+
